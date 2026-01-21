@@ -1,0 +1,167 @@
+        .navbar{
+            background-color: grey;
+            padding: 10px 15px;
+        }
+       .nav-menu{
+           list-style: none;
+           display: flex;
+           justify-content: center;
+           font-size: 25px;
+           align-items: center;
+           gap: 25px;
+        }
+       .nav-link{
+           color: blue;
+           text-decoration: none;
+           font-family: DejaVu-Sans-Mono;
+       }
+       .nav-link:hover{
+           color: orangered;
+           background-color: black;
+           padding: 10px;
+           border-radius: 15px;
+       }
+       .signup-btn{
+           background-color: green;
+           color: orangered;
+           font-size: 20px;
+           border-radius: 10px;
+           cursor: pointer;
+           padding: 10px;
+       }
+       .signup-btn:hover{
+           color: gold;
+           background-color: black;
+       }
+       main{
+           background-color: wheat;
+           padding: 15px 20px;
+           margin: 20px auto;
+           max-width: 1000px;
+
+       }
+       h1{
+           background-color: dodgerblue;
+           padding: 10px;
+           max-width: 200px;
+           border-radius: 10px;
+           font-family: cursive;
+           color: lime;
+           font-size: 40px;
+           text-align: center;
+           margin-left: 400px;
+           text-decoration: underline;
+       }
+       .hero-image{
+           background-image: url("https://pixabay.com/get/g3ee4019cb6de03cd547a62622bd40d9c8678a280ca13e16aa24f1236dcb8dc5936cbcf6ce686304df4340e3608a6add59cda0a11c67a0ff5761f098965a745b499e670e5b20ddf5bb42c8cdec9292199_1920.jpg?attachment=");
+           background-size: cover;
+           background-position: center;
+           height: 440px;
+           border-radius: 10px;
+       }
+       .hero-text{
+           font-size: 35px;
+           text-align: center;
+           font-family: MathJax_Caligraphic;
+           color: springgreen;
+           font-weight: bolder;
+           position: relative;
+           top: 50%;
+       }
+       .content{
+           background-color: lightblue;
+           padding: 15px 20px;
+           border-radius: 10px;
+       }
+       #content{
+           font-family: monospace;
+           font-size: 15px;
+           color: blue;
+       }
+       .content h1 {
+           background-color: gold;
+           font-family: MathJax_Caligraphic;
+           font-size: 20px;
+           text-decoration: underline;
+           color: black;
+           border-radius: 10px;
+           /*padding: 15px;*/
+           max-width: 400px;
+           text-align: center;
+           margin-right: auto;
+           border-bottom: 2px solid black;
+       }
+       iframe{
+           width: 15%;
+           border-radius: 10px;
+           display: inline-block;
+       }
+       .about {
+           color: dodgerblue;
+           font-family: Mono;
+       }
+
+       .about-page{
+           background-color: wheat;
+           padding: 15px 20px;
+           margin: 20px auto;
+           max-width: 1000px;
+       }
+
+        .hero-text-2{
+            color: blue;
+            font-family: Cuneiform;
+            text-align: center;
+            font-size: 30px;
+            padding: 10px;
+        }
+
+        .about-heading{
+            font-family: droid-mono;
+            color: deepskyblue;
+            background-color: burlywood;
+            font-size: 20px;
+            text-decoration: underline;
+            max-width: 250px;
+        }
+        .about-par{
+            color: darkgreen;
+            font-family: Dialog;
+        }
+        .about-h2{
+            font-family: droid-mono;
+            color: burlywood;
+            background-color: deepskyblue;
+            font-size: 20px;
+            text-align: center;
+            max-width: 250px;
+        }
+        /*.department{*/
+        /*    color: darkgreen;*/
+        /*    font-family: droid-mono;*/
+        /*}*/
+        /*.payment-info{*/
+        /*    font-family: SansSerif;*/
+        /*    color: blue;*/
+        /*}*/
+        /*#profile{*/
+        /*   background-color: limegreen;*/
+        /*    padding: 40px;*/
+        /*    color: black;*/
+        /*    margin-bottom: 30px;*/
+        /*    font-family: Cuneiform;*/
+        /*}*/
+        /*#details{*/
+        /*    background-color: darkorange;*/
+        /*    padding: 40px;*/
+        /*    color: black;*/
+        /*    margin-bottom: 30px;*/
+        /*    font-family: monospace;*/
+        /*}*/
+        /*#payment {*/
+        /*    background-color: goldenrod;*/
+        /*    padding: 40px;*/
+        /*    color: black;*/
+        /*    margin-bottom: 30px;*/
+        /*    font-family: cursive;*/
+        /*}*/
